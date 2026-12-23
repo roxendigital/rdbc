@@ -1,4 +1,4 @@
-# Roxen Dynamics — static site
+# Roxen Digital — static site
 
 Deploy this folder as-is.
 
